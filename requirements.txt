@@ -1,0 +1,10 @@
+psycopg2-binary
+openai
+qdrant-client
+networkx
+pydantic
+python-dotenv
+tqdm
+pandas
+tenacity
+python-dotenv

@@ -1,0 +1,17 @@
+.env
+.DS_Store
+venv/
+__pycache__/
+logs/*.log
+logs/*.json
+logs/*.csv
+qdrant_data/
+qdrant_storage/
+*.pyc
+*.md
+CODE_LEVEL_DEEP_DIVE.md
+DRY_RUN_REPORT_EXPLANATION.md
+IMPLEMENTATION_VERIFICATION.md
+LOGIC_EXPLANATION.md
+REAL_DATA_WALKTHROUGH.md
+VECTOR_STORAGE_EXPLAINED.md
